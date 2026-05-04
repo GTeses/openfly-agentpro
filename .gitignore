@@ -1,0 +1,53 @@
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.so
+
+# Local environments and caches
+.venv/
+venv/
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Logs and job outputs
+*.log
+*.out
+*.err
+wandb/
+eval[0-9]*
+evalbase*
+evalnormal
+evalx19clean
+evalx342k_*
+evalx343k_*
+evalx344k_*
+evalx345k_*
+evalx34_[0-9]*
+evalx37tmlp_*
+evalx38_[0-9]*
+train/evalx38_[0-9]*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+tool_ws/build/
+tool_ws/install/
+tool_ws/log/
+
+# Large generated assets, datasets, and checkpoints
+models/
+openflydataset/
+runs/
+tfdsnoany45/
+tfdspool/
+rendered_pose_export/
+train_final.json
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.tfrecord*
